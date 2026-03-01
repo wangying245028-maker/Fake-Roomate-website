@@ -1,28 +1,28 @@
-# Autoph 官网
+# Umm Done Website
 
-该目录是 `Autoph` 图像编辑 Agent 的静态官网源码，包含产品介绍、隐私协议与用户协议。
+This directory contains the static website source for `Umm Done`, including the homepage, privacy policy, and terms of service.
 
-## 页面说明
+## Pages
 
-- `index.html`：官网主页（功能介绍精简版）
-- `privacy.html`：隐私协议（明确“不上传图片内容”原则）
-- `terms.html`：用户协议
-- `styles.css`：公共样式
-- `script.js`：导航交互脚本
+- `index.html`: Homepage (concise product messaging)
+- `privacy.html`: Privacy policy (explicit "images never go to cloud" commitment)
+- `terms.html`: Terms of service
+- `styles.css`: Shared styles
+- `script.js`: Navigation and interactions
 
-## 设计约束
+## Content Constraints
 
-- 不放下载链接模块
-- 不放图标展示模块
-- 不放联系人信息
-- 功能描述保持克制，不做夸张宣传
+- No download links
+- No icon showcase blocks
+- No contact information
+- Keep product claims concise and non-exaggerated
 
-## 本地预览
+## Local Preview
 
-在 `website` 目录执行：
+Run this inside the `website` directory:
 
 ```bash
 python -m http.server 8000
 ```
 
-然后访问：`http://localhost:8000`
+Then open: `http://localhost:8000`

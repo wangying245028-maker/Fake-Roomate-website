@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Autoph 图像编辑 Agent</title>
-    <meta name="description" content="Autoph 是本地优先的图像编辑 Agent，支持自然语言批量编辑，图片内容不上传云端。">
+    <title>Umm Done - Privacy-First Image Editing Agent</title>
+    <meta name="description" content="Umm Done is a privacy-first image editing agent. Your images never go to the cloud and are always processed on-device.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -47,12 +47,12 @@
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <span class="logo-text">Autoph</span>
+                <span class="logo-text">Umm Done</span>
             </div>
             <div class="nav-menu">
-                <a href="#features" class="nav-link">功能</a>
-                <a href="privacy.html" class="nav-link">隐私协议</a>
-                <a href="terms.html" class="nav-link">用户协议</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="privacy.html" class="nav-link">Privacy</a>
+                <a href="terms.html" class="nav-link">Terms</a>
             </div>
             <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
                 <span></span><span></span><span></span>
@@ -62,42 +62,43 @@
 
     <div class="mobile-menu-overlay" id="mobile-menu-overlay">
         <div class="mobile-menu">
-            <a href="#features" class="nav-link">功能</a>
-            <a href="privacy.html" class="nav-link">隐私协议</a>
-            <a href="terms.html" class="nav-link">用户协议</a>
+            <a href="#features" class="nav-link">Features</a>
+            <a href="privacy.html" class="nav-link">Privacy</a>
+            <a href="terms.html" class="nav-link">Terms</a>
         </div>
     </div>
 
     <section class="hero">
         <div class="hero-inner">
-            <div class="badge">本地优先 · 图像编辑 Agent</div>
-            <h1 class="hero-title">用自然语言，直接编辑图片</h1>
+            <div class="badge">Privacy-First · Image Editing Agent</div>
+            <h1 class="hero-title">Edit Images with Natural Language</h1>
             <p class="hero-sub">
-                Autoph 支持滤镜、亮度、对比度、灰度、旋转、裁剪、指定比例、添加背景、抠图、添加水印、格式转换与压缩等常见操作。
-                编辑在本地执行，云端仅负责动作编排，不处理图片内容。
+                Umm Done supports filters, brightness, contrast, grayscale, rotation, crop, fixed ratio, background replacement,
+                cutout, watermark, format conversion, compression, and more.
             </p>
             <div class="hero-note">
-                我们会收集设备 ID 与操作信息，用于稳定性分析和体验优化；不会上传你的原图或编辑后的图像内容。
+                Images never, under any circumstance, go to the cloud. They are always processed on-device.
+                We only collect device ID and operation logs for reliability and product improvement.
             </div>
         </div>
     </section>
 
     <section id="features" class="features">
         <div class="container">
-            <div class="sec-label">功能概览</div>
-            <h2 class="sec-title">核心能力</h2>
+            <div class="sec-label">Product Overview</div>
+            <h2 class="sec-title">Core Capabilities</h2>
             <div class="feat-grid">
                 <div class="feat-card">
-                    <h3>自然语言编辑</h3>
-                    <p>直接输入“提亮一点并裁剪成 1:1”等指令，系统自动拆解并执行对应编辑动作。</p>
+                    <h3>Natural Language Editing</h3>
+                    <p>Type commands like "increase brightness and crop to 1:1" and the system executes the edit pipeline automatically.</p>
                 </div>
                 <div class="feat-card">
-                    <h3>本地处理</h3>
-                    <p>图片处理在设备本地完成，减少外传风险；云端仅负责流程调度与指令编排。</p>
+                    <h3>Strict On-Device Processing</h3>
+                    <p>Your source images and edited images stay on your device. Cloud only orchestrates actions, not image content.</p>
                 </div>
                 <div class="feat-card">
-                    <h3>批量并行</h3>
-                    <p>支持最多 99 张图片并行处理，适合重复任务和高频编辑场景。</p>
+                    <h3>Parallel Batch Processing</h3>
+                    <p>Process up to 99 images in parallel, optimized for repetitive and high-frequency editing tasks.</p>
                 </div>
             </div>
         </div>
@@ -105,35 +106,35 @@
 
     <section class="steps">
         <div class="steps-inner">
-            <div class="sec-label">使用流程</div>
-            <h2 class="sec-title" style="text-align:center;margin-bottom:32px;">三步完成</h2>
+            <div class="sec-label">Workflow</div>
+            <h2 class="sec-title" style="text-align:center;margin-bottom:32px;">Three Steps</h2>
             <div class="step-list">
                 <div class="step">
                     <div class="step-num">01</div>
-                    <h4>选择图片</h4>
-                    <p>单张或批量导入待处理图片。</p>
+                    <h4>Select Images</h4>
+                    <p>Import one image or a batch.</p>
                 </div>
                 <div class="step">
                     <div class="step-num">02</div>
-                    <h4>输入指令</h4>
-                    <p>用自然语言描述你希望的修改结果。</p>
+                    <h4>Describe Changes</h4>
+                    <p>Use plain English instructions.</p>
                 </div>
                 <div class="step">
                     <div class="step-num">03</div>
-                    <h4>本地执行</h4>
-                    <p>系统自动执行并输出处理结果。</p>
+                    <h4>Run On Device</h4>
+                    <p>Edits run locally and export results.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <footer>
-        <div class="footer-logo">Autoph</div>
+        <div class="footer-logo">Umm Done</div>
         <div>
-            <a href="privacy.html">隐私协议</a>
-            <a href="terms.html">用户协议</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
         </div>
-        <p style="margin-top:12px;">© 2026 Autoph. All rights reserved.</p>
+        <p style="margin-top:12px;">© 2026 Umm Done. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>
